@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-character-icon",
+  "kind": "character_icon",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-character-icon/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-character-icon/",
+  "status": "ready"
+}
